@@ -1,0 +1,18 @@
+# Rust build artifacts
+/target/
+
+# Download output
+/downloads/
+
+# DeepSeek TUI metadata
+/.deepseek/
+
+# Binary artifacts
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

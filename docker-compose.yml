@@ -1,0 +1,9 @@
+services:
+  resume-download:
+    build: .
+    image: resume-download:latest
+    volumes:
+      # 将宿主机的 downloads 目录挂载到容器的 /downloads
+      - ./downloads:/downloads
+    # 默认显示帮助；运行时通过 command 覆盖
+    command: ["--help"]
